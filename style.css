@@ -1,13 +1,18 @@
-*{
+/* *{
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-}
+    color: aqua;
+} */
 .main{
     border: 2px solid;
     width: 300px;
     height: 400px;
     border-radius: 20px;
     /* margin-top: 100px ; */
-    margin: 200px auto;
+    margin: 100px auto;
+    /* color: rgb(192, 34, 166); */
+    color: blue;
+    background-image: url('img1.png');
+    background-size: cover;
 }
